@@ -1,0 +1,15 @@
+# TalentScout Hiring Assistant - Dependencies
+
+# Web Framework
+streamlit>=1.28.0
+
+# HTTP Requests (for Ollama API)
+requests>=2.31.0
+
+# Note: The following are Python standard library modules (no installation needed):
+# - json
+# - os
+# - re
+# - pathlib
+# - dataclasses
+# - typing
